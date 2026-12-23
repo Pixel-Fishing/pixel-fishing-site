@@ -1,2 +1,15 @@
 Silkscreen, by Jason Kottke, is licensed under the SIL Open Font License 1.1.
 https://fonts.google.com/specimen/Silkscreen  ·  https://openfontlicense.org
+
+--------------------------------------------------------------------------
+Also in this directory, each under the SIL Open Font License 1.1:
+
+  fraunces-var.woff2     Fraunces, by Undercase Type
+                         https://fonts.google.com/specimen/Fraunces
+  karla-var.woff2        Karla, by Jonathan Pinhorn
+                         https://fonts.google.com/specimen/Karla
+  press-start-2p.woff2   Press Start 2P, by CodeMan38
+                         https://fonts.google.com/specimen/Press+Start+2P
+
+Self-hosted because Top.gg strips @import from a listing's custom CSS, so
+a listing cannot reach Google Fonts. The latin subset only.
